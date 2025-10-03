@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Embedded PowerPoint</title>
+</head>
+<body>
+  <h2>My Presentation</h2>
+  <iframe 
+    src="https://docs.google.com/presentation/d/1zqjLFZAFS8qsvw741z-A9NbwaZHMS9en/edit?usp=drivesdk&ouid=116443395800871320143&rtpof=true&sd=true" 
+    frameborder="0" 
+    width="960" 
+    height="569" 
+    allowfullscreen="true" 
+    mozallowfullscreen="true" 
+    webkitallowfullscreen="true">
+  </iframe>
+</body>
+</html>
